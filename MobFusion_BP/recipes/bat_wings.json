@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "mobfusion:bat_wings_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": ["F F", "FNF", "F F"],
+    "key": {
+      "F": { "item": "minecraft:leather" },
+      "N": { "item": "minecraft:feather" }
+    },
+    "result": { "item": "mobfusion:bat_wings", "count": 1 }
+  }
+}

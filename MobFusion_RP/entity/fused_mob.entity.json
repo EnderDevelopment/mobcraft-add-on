@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "mobfusion:fused_mob",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/zombie/zombie"
+      },
+      "geometry": {
+        "default": "geometry.zombie"
+      },
+      "render_controllers": ["controller.render.zombie"],
+      "spawn_egg": {
+        "texture": "zombie",
+        "texture_index": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mob Fusion Workshop",
+    "description": "Combine mob parts to create a named fused creature.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "version": "1.0.0",
+      "uuid": "uuid-placeholder",
+      "dependencies": [
+        {
+          "module_name": "@minecraft/server",
+          "version": "2.9.0"
+        }
+      ]
+    }
+  ]
+}

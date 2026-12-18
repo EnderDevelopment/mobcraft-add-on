@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "mobfusion:zombie_head_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": ["RRR", "RFR", "RRR"],
+    "key": {
+      "R": { "item": "minecraft:rotten_flesh" },
+      "F": { "item": "minecraft:fermented_spider_eye" }
+    },
+    "result": { "item": "mobfusion:zombie_head", "count": 1 }
+  }
+}

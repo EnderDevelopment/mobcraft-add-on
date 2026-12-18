@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "mobfusion:creeper_head_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": ["GCG", "CTC", "GCG"],
+    "key": {
+      "G": { "item": "minecraft:gunpowder" },
+      "C": { "item": "minecraft:coal" },
+      "T": { "item": "minecraft:tnt" }
+    },
+    "result": { "item": "mobfusion:creeper_head", "count": 1 }
+  }
+}
